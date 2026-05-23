@@ -13,6 +13,7 @@ body {
   color: #1a2744;
   background: #fff;
   -webkit-font-smoothing: antialiased;
+  font-family: var(--font-sofia-pro), sans-serif;
 }
 
 @keyframes marquee {
@@ -33,3 +34,12 @@ body {
 
 /* Playfair as serif fallback for build env */
 .font-serif { font-family: Georgia, "Times New Roman", serif; }
+
+h1, h2, h3 {
+  font-family: var(--font-sofia-pro), sans-serif;
+  color: #01005B;
+}
+
+header {
+  height: 64px; /* fixed, doesn't react to viewport changes */
+}

@@ -18,6 +18,7 @@ const config: Config = {
       fontFamily: {
         sans: ["var(--font-geist-sans)", "sans-serif"],
         serif: ["var(--font-playfair)", "Georgia", "serif"],
+          sofia: ["var(--font-sofia-pro)", "sans-serif"],
       },
       animation: {
         marquee: "marquee 30s linear infinite",

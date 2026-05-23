@@ -55,33 +55,33 @@ export const fallbackData = {
     heroHeadline: "Don't apologize for being comfortable.",
     heroSubline: "",
     ctaText: "Customize Your Outfit",
-    founderName: "Insert Name",
+    founderName: "[Insert Name]",
     founderStory:
-      "Hi! My name's [Insert Name], and I founded [Insert] in ___. Our signature fabric is incredibly comfortable — unlike anything you've ever felt. From the compostable packaging, to the supplied washing bag, even the garments smells like fresh herbs when I first held them. We started this company because we believed that comfort shouldn't come at the cost of the planet. Every piece we make is ethically sourced, responsibly produced, and designed to last a lifetime.",
+      "Hi! My name's [Insert Name], and I founded [Insert] in ____.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce lobortis sapien facilisis tincidunt pellentesque. In eget ipsum et felis finibus consequat.\n\nFusce non nibh luctus, dignissim risus quis, bibendum dolor. Donec placerat volutpat ligula, ac consectetur felis varius non. Aliquam a nunc rutrum, porttitor dolor eu, pellentesque est. Vivamus id arcu congue, faucibus libero nec, placerat ligula.\n\nOrci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Sed eu nisl a metus ultrices sodales.\n\nFusce non ante velit. Sed auctor odio eu semper molestie. Nam mattis, sapien eget lobortis fringilla, eros ipsum tristique tellus, ac convallis urna massa at nibh.\n\nDuis non fermentum augue. Vivamus laoreet aliquam risus, sed euismod leo aliquam ut. Vivamus in felis eu lacus feugiat aliquam nec in sapien.\n\nCras mattis varius mollis.",
     ctaReviewText: "Over 500+ 5 Star Reviews Online",
   } as SiteConfig & { ctaReviewText: string },
 
   features: [
     {
-      icon: "🌿",
+      icon: "Green",
       title: "Ethically sourced.",
       description:
         "Our fabrics and garments are made in Portugal. We build strong relationships with our immediate suppliers and visit as often as possible.",
     },
     {
-      icon: "♻️",
+      icon: "Envi",
       title: "Responsibly made.",
       description:
         "No wasteful extras, like tags or plastic packaging. We care deeply about reducing our environmental footprint at every step.",
     },
     {
-      icon: "☀️",
+      icon: "Sunmoon",
       title: "Made for living in.",
       description:
         "Beautiful, comfortable loungewear for day or night. Designed to move with you through every moment of your day.",
     },
     {
-      icon: "〰️",
+      icon: "Wave",
       title: "Unimaginably comfortable.",
       description:
         "Our signature fabric is incredibly comfortable — unlike anything you've ever felt. Once you try it, you'll never go back.",
